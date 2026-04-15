@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+    background: linear-gradient(to bottom, rgb(53, 27, 0), rgb(89, 45, 0), rgb(113, 56, 0));
+}
+
+.main {
+    width: 380px;
+    height: 500px;
+    background: rgb(64, 0, 0);
+    overflow: hidden;
+    background: url("treasure-hunt.jpeg") no-repeat center / cover;
+    border-radius: 10px;
+    box-shadow: 5px 20px 50px rgb(157, 79, 0);
+    position: relative;
+}
+
+#chk {
+    display: none; /* Hide the checkbox visually */
+}
+
+.signup, .login {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+}
+
+.signup {
+    z-index: 2;
+    transform: translateY(0);
+}
+
+.login {
+    z-index: 1;
+    background: url("treasure-hunt.jpeg") no-repeat center / cover;
+    border-radius: 30% / 10%;
+    transform: translateY(-100%);
+}
+
+label {
+    color: rgb(128, 0, 0);
+    font-size: 3em;
+    justify-content: center;
+    display: flex;
+    margin: 60px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+
+input {
+    width: 60%;
+    height: 20px;
+    background: rgb(255, 255, 255);
+    justify-content: center;
+    display: flex;
+    margin: 20px auto;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 60%;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    display: block;
+    color: beige;
+    background: rgb(64, 0, 0);
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 20px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: 0.2s ease-in;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(64, 0, 0);
+}
+
+#chk:checked ~ .signup {
+    transform: translateY(100%);
+    z-index: 1;
+}
+
+#chk:checked ~ .login {
+    transform: translateY(0);
+    z-index: 2;
+}
+
+.login label {
+    color: rgb(128, 0, 0);
+    transform: scale(0.6);
+}
+
+#chk:checked ~ .login label {
+    transform: scale(1);
+}
+
+#chk:checked ~ .signup label {
+    transform: scale(0.6);
+}

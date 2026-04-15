@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lobster', cursive; /* Default font-family */
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: rgb(255, 223, 191);
+}
+
+.row {
+    width: 100%;
+    padding: 50px 20px; /* Adjusted padding for responsiveness */
+    display: flex; /* Use flexbox for easier alignment */
+    align-items: center; /* Center items vertically */
+    justify-content: center; /* Center items horizontally */
+}
+
+.image-section {
+    flex: 1; /* Takes up 50% of the row width */
+    margin-right: 20px; /* Adjusted spacing between image and content */
+}
+
+.image-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content {
+    flex: 1; /* Takes up 50% of the row width */
+    margin-left: 20px; /* Adjusted spacing between image and content */
+}
+
+.about-heading {
+    font-family: Times New Roman, sans-serif; /* Change font-family for the About Us heading */
+    font-size: 36px; /* Adjusted font size */
+    color: #222;
+    margin-top: 20px; /* Adjusted margin top */
+    text-align: center; /* Center align the heading */
+}
+
+.content h2 {
+    font-size: 24px; /* Adjusted font size */
+    font-family: sans-serif;
+    color: rgb(128, 64, 0);
+    margin-top: 20px; /* Adjusted margin top */
+}
+
+.content p {
+    font-size: 18px; /* Adjusted font size */
+    font-family: serif;
+    margin-top: 10px;
+    line-height: 1.6; /* Adjusted line height */
+}
